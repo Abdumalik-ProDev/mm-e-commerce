@@ -1,0 +1,6 @@
+target
+.git
+.gitignore
+.env.local
+.env.*.local
+**/*.log

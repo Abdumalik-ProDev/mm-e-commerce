@@ -1,0 +1,17 @@
+/home/_ProDev_/Portfolio/E-Commerce/C#-Commerce/src/Modules/ECommerce.Modules.Cart/bin/Debug/net8.0/ECommerce.Modules.Cart.deps.json
+/home/_ProDev_/Portfolio/E-Commerce/C#-Commerce/src/Modules/ECommerce.Modules.Cart/bin/Debug/net8.0/ECommerce.Modules.Cart.dll
+/home/_ProDev_/Portfolio/E-Commerce/C#-Commerce/src/Modules/ECommerce.Modules.Cart/bin/Debug/net8.0/ECommerce.Modules.Cart.pdb
+/home/_ProDev_/Portfolio/E-Commerce/C#-Commerce/src/Modules/ECommerce.Modules.Cart/bin/Debug/net8.0/ECommerce.Core.dll
+/home/_ProDev_/Portfolio/E-Commerce/C#-Commerce/src/Modules/ECommerce.Modules.Cart/bin/Debug/net8.0/ECommerce.Infrastructure.dll
+/home/_ProDev_/Portfolio/E-Commerce/C#-Commerce/src/Modules/ECommerce.Modules.Cart/bin/Debug/net8.0/ECommerce.Core.pdb
+/home/_ProDev_/Portfolio/E-Commerce/C#-Commerce/src/Modules/ECommerce.Modules.Cart/bin/Debug/net8.0/ECommerce.Infrastructure.pdb
+/home/_ProDev_/Portfolio/E-Commerce/C#-Commerce/src/Modules/ECommerce.Modules.Cart/obj/Debug/net8.0/ECommerce.Modules.Cart.csproj.AssemblyReference.cache
+/home/_ProDev_/Portfolio/E-Commerce/C#-Commerce/src/Modules/ECommerce.Modules.Cart/obj/Debug/net8.0/ECommerce.Modules.Cart.GeneratedMSBuildEditorConfig.editorconfig
+/home/_ProDev_/Portfolio/E-Commerce/C#-Commerce/src/Modules/ECommerce.Modules.Cart/obj/Debug/net8.0/ECommerce.Modules.Cart.AssemblyInfoInputs.cache
+/home/_ProDev_/Portfolio/E-Commerce/C#-Commerce/src/Modules/ECommerce.Modules.Cart/obj/Debug/net8.0/ECommerce.Modules.Cart.AssemblyInfo.cs
+/home/_ProDev_/Portfolio/E-Commerce/C#-Commerce/src/Modules/ECommerce.Modules.Cart/obj/Debug/net8.0/ECommerce.Modules.Cart.csproj.CoreCompileInputs.cache
+/home/_ProDev_/Portfolio/E-Commerce/C#-Commerce/src/Modules/ECommerce.Modules.Cart/obj/Debug/net8.0/ECommerce.Modules.Cart.csproj.CopyComplete
+/home/_ProDev_/Portfolio/E-Commerce/C#-Commerce/src/Modules/ECommerce.Modules.Cart/obj/Debug/net8.0/ECommerce.Modules.Cart.dll
+/home/_ProDev_/Portfolio/E-Commerce/C#-Commerce/src/Modules/ECommerce.Modules.Cart/obj/Debug/net8.0/refint/ECommerce.Modules.Cart.dll
+/home/_ProDev_/Portfolio/E-Commerce/C#-Commerce/src/Modules/ECommerce.Modules.Cart/obj/Debug/net8.0/ECommerce.Modules.Cart.pdb
+/home/_ProDev_/Portfolio/E-Commerce/C#-Commerce/src/Modules/ECommerce.Modules.Cart/obj/Debug/net8.0/ref/ECommerce.Modules.Cart.dll

@@ -1,0 +1,17 @@
+/home/_ProDev_/Portfolio/E-Commerce/C#-Commerce/src/Modules/ECommerce.Modules.User/bin/Debug/net8.0/ECommerce.Modules.User.deps.json
+/home/_ProDev_/Portfolio/E-Commerce/C#-Commerce/src/Modules/ECommerce.Modules.User/bin/Debug/net8.0/ECommerce.Modules.User.dll
+/home/_ProDev_/Portfolio/E-Commerce/C#-Commerce/src/Modules/ECommerce.Modules.User/bin/Debug/net8.0/ECommerce.Modules.User.pdb
+/home/_ProDev_/Portfolio/E-Commerce/C#-Commerce/src/Modules/ECommerce.Modules.User/bin/Debug/net8.0/ECommerce.Core.dll
+/home/_ProDev_/Portfolio/E-Commerce/C#-Commerce/src/Modules/ECommerce.Modules.User/bin/Debug/net8.0/ECommerce.Infrastructure.dll
+/home/_ProDev_/Portfolio/E-Commerce/C#-Commerce/src/Modules/ECommerce.Modules.User/bin/Debug/net8.0/ECommerce.Core.pdb
+/home/_ProDev_/Portfolio/E-Commerce/C#-Commerce/src/Modules/ECommerce.Modules.User/bin/Debug/net8.0/ECommerce.Infrastructure.pdb
+/home/_ProDev_/Portfolio/E-Commerce/C#-Commerce/src/Modules/ECommerce.Modules.User/obj/Debug/net8.0/ECommerce.Modules.User.csproj.AssemblyReference.cache
+/home/_ProDev_/Portfolio/E-Commerce/C#-Commerce/src/Modules/ECommerce.Modules.User/obj/Debug/net8.0/ECommerce.Modules.User.GeneratedMSBuildEditorConfig.editorconfig
+/home/_ProDev_/Portfolio/E-Commerce/C#-Commerce/src/Modules/ECommerce.Modules.User/obj/Debug/net8.0/ECommerce.Modules.User.AssemblyInfoInputs.cache
+/home/_ProDev_/Portfolio/E-Commerce/C#-Commerce/src/Modules/ECommerce.Modules.User/obj/Debug/net8.0/ECommerce.Modules.User.AssemblyInfo.cs
+/home/_ProDev_/Portfolio/E-Commerce/C#-Commerce/src/Modules/ECommerce.Modules.User/obj/Debug/net8.0/ECommerce.Modules.User.csproj.CoreCompileInputs.cache
+/home/_ProDev_/Portfolio/E-Commerce/C#-Commerce/src/Modules/ECommerce.Modules.User/obj/Debug/net8.0/ECommerce.Modules.User.csproj.CopyComplete
+/home/_ProDev_/Portfolio/E-Commerce/C#-Commerce/src/Modules/ECommerce.Modules.User/obj/Debug/net8.0/ECommerce.Modules.User.dll
+/home/_ProDev_/Portfolio/E-Commerce/C#-Commerce/src/Modules/ECommerce.Modules.User/obj/Debug/net8.0/refint/ECommerce.Modules.User.dll
+/home/_ProDev_/Portfolio/E-Commerce/C#-Commerce/src/Modules/ECommerce.Modules.User/obj/Debug/net8.0/ECommerce.Modules.User.pdb
+/home/_ProDev_/Portfolio/E-Commerce/C#-Commerce/src/Modules/ECommerce.Modules.User/obj/Debug/net8.0/ref/ECommerce.Modules.User.dll

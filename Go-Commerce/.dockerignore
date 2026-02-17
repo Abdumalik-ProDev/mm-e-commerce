@@ -1,0 +1,22 @@
+# VCS
+.git
+.gitignore
+
+# Local env and editor files
+.env
+.env.*
+!.env.example
+.idea
+.vscode
+.DS_Store
+
+# Build/test/cache artifacts
+bin
+dist
+tmp
+temp
+*.log
+*.out
+coverage.out
+coverage.html
+

@@ -1,0 +1,29 @@
+# Binaries and build output
+/bin/
+/dist/
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Go test/coverage artifacts
+*.test
+*.out
+coverage.out
+coverage.html
+
+# Local env and secrets
+.env
+
+# Editor/OS files
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Logs and temp files
+*.log
+tmp/
+temp/

@@ -1,0 +1,17 @@
+/home/_ProDev_/Portfolio/E-Commerce/C#-Commerce/src/Modules/ECommerce.Modules.Order/bin/Debug/net8.0/ECommerce.Modules.Order.deps.json
+/home/_ProDev_/Portfolio/E-Commerce/C#-Commerce/src/Modules/ECommerce.Modules.Order/bin/Debug/net8.0/ECommerce.Modules.Order.dll
+/home/_ProDev_/Portfolio/E-Commerce/C#-Commerce/src/Modules/ECommerce.Modules.Order/bin/Debug/net8.0/ECommerce.Modules.Order.pdb
+/home/_ProDev_/Portfolio/E-Commerce/C#-Commerce/src/Modules/ECommerce.Modules.Order/bin/Debug/net8.0/ECommerce.Core.dll
+/home/_ProDev_/Portfolio/E-Commerce/C#-Commerce/src/Modules/ECommerce.Modules.Order/bin/Debug/net8.0/ECommerce.Infrastructure.dll
+/home/_ProDev_/Portfolio/E-Commerce/C#-Commerce/src/Modules/ECommerce.Modules.Order/bin/Debug/net8.0/ECommerce.Core.pdb
+/home/_ProDev_/Portfolio/E-Commerce/C#-Commerce/src/Modules/ECommerce.Modules.Order/bin/Debug/net8.0/ECommerce.Infrastructure.pdb
+/home/_ProDev_/Portfolio/E-Commerce/C#-Commerce/src/Modules/ECommerce.Modules.Order/obj/Debug/net8.0/ECommerce.Modules.Order.csproj.AssemblyReference.cache
+/home/_ProDev_/Portfolio/E-Commerce/C#-Commerce/src/Modules/ECommerce.Modules.Order/obj/Debug/net8.0/ECommerce.Modules.Order.GeneratedMSBuildEditorConfig.editorconfig
+/home/_ProDev_/Portfolio/E-Commerce/C#-Commerce/src/Modules/ECommerce.Modules.Order/obj/Debug/net8.0/ECommerce.Modules.Order.AssemblyInfoInputs.cache
+/home/_ProDev_/Portfolio/E-Commerce/C#-Commerce/src/Modules/ECommerce.Modules.Order/obj/Debug/net8.0/ECommerce.Modules.Order.AssemblyInfo.cs
+/home/_ProDev_/Portfolio/E-Commerce/C#-Commerce/src/Modules/ECommerce.Modules.Order/obj/Debug/net8.0/ECommerce.Modules.Order.csproj.CoreCompileInputs.cache
+/home/_ProDev_/Portfolio/E-Commerce/C#-Commerce/src/Modules/ECommerce.Modules.Order/obj/Debug/net8.0/ECommerce.Modules.Order.csproj.CopyComplete
+/home/_ProDev_/Portfolio/E-Commerce/C#-Commerce/src/Modules/ECommerce.Modules.Order/obj/Debug/net8.0/ECommerce.Modules.Order.dll
+/home/_ProDev_/Portfolio/E-Commerce/C#-Commerce/src/Modules/ECommerce.Modules.Order/obj/Debug/net8.0/refint/ECommerce.Modules.Order.dll
+/home/_ProDev_/Portfolio/E-Commerce/C#-Commerce/src/Modules/ECommerce.Modules.Order/obj/Debug/net8.0/ECommerce.Modules.Order.pdb
+/home/_ProDev_/Portfolio/E-Commerce/C#-Commerce/src/Modules/ECommerce.Modules.Order/obj/Debug/net8.0/ref/ECommerce.Modules.Order.dll

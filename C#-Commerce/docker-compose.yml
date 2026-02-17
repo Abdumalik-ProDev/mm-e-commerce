@@ -1,0 +1,42 @@
+version: '3.8'
+
+services:
+  ecommerce-api:
+    image: ecommerce-api
+    build:
+      context: .
+      dockerfile: Dockerfile
+    ports:
+      - "5000:8080"
+      - "5001:8081"
+    environment:
+      - ASPNETCORE_ENVIRONMENT=Development
+      - ASPNETCORE_HTTP_PORTS=8080
+      - ASPNETCORE_HTTPS_PORTS=8081
+      - ConnectionStrings__Database=Host=postgres;Port=5432;Database=ecommerce;Username=postgres;Password=postgres
+      - Redis__Configuration=redis:6379
+      - Jwt__Issuer=ecommerce
+      - Jwt__Audience=ecommerce
+      - Jwt__SecretKey=super-secret-key-that-is-at-least-32-chars-long
+    depends_on:
+      - postgres
+      - redis
+
+  postgres:
+    image: postgres:15-alpine
+    environment:
+      - POSTGRES_USER=postgres
+      - POSTGRES_PASSWORD=postgres
+      - POSTGRES_DB=ecommerce
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres-data:/var/lib/postgresql/data
+
+  redis:
+    image: redis:7-alpine
+    ports:
+      - "6379:6379"
+
+volumes:
+  postgres-data:

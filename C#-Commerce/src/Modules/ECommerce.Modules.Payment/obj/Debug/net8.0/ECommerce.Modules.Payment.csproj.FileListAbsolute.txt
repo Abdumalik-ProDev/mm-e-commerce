@@ -1,0 +1,17 @@
+/home/_ProDev_/Portfolio/E-Commerce/C#-Commerce/src/Modules/ECommerce.Modules.Payment/bin/Debug/net8.0/ECommerce.Modules.Payment.deps.json
+/home/_ProDev_/Portfolio/E-Commerce/C#-Commerce/src/Modules/ECommerce.Modules.Payment/bin/Debug/net8.0/ECommerce.Modules.Payment.dll
+/home/_ProDev_/Portfolio/E-Commerce/C#-Commerce/src/Modules/ECommerce.Modules.Payment/bin/Debug/net8.0/ECommerce.Modules.Payment.pdb
+/home/_ProDev_/Portfolio/E-Commerce/C#-Commerce/src/Modules/ECommerce.Modules.Payment/bin/Debug/net8.0/ECommerce.Core.dll
+/home/_ProDev_/Portfolio/E-Commerce/C#-Commerce/src/Modules/ECommerce.Modules.Payment/bin/Debug/net8.0/ECommerce.Infrastructure.dll
+/home/_ProDev_/Portfolio/E-Commerce/C#-Commerce/src/Modules/ECommerce.Modules.Payment/bin/Debug/net8.0/ECommerce.Core.pdb
+/home/_ProDev_/Portfolio/E-Commerce/C#-Commerce/src/Modules/ECommerce.Modules.Payment/bin/Debug/net8.0/ECommerce.Infrastructure.pdb
+/home/_ProDev_/Portfolio/E-Commerce/C#-Commerce/src/Modules/ECommerce.Modules.Payment/obj/Debug/net8.0/ECommerce.Modules.Payment.csproj.AssemblyReference.cache
+/home/_ProDev_/Portfolio/E-Commerce/C#-Commerce/src/Modules/ECommerce.Modules.Payment/obj/Debug/net8.0/ECommerce.Modules.Payment.GeneratedMSBuildEditorConfig.editorconfig
+/home/_ProDev_/Portfolio/E-Commerce/C#-Commerce/src/Modules/ECommerce.Modules.Payment/obj/Debug/net8.0/ECommerce.Modules.Payment.AssemblyInfoInputs.cache
+/home/_ProDev_/Portfolio/E-Commerce/C#-Commerce/src/Modules/ECommerce.Modules.Payment/obj/Debug/net8.0/ECommerce.Modules.Payment.AssemblyInfo.cs
+/home/_ProDev_/Portfolio/E-Commerce/C#-Commerce/src/Modules/ECommerce.Modules.Payment/obj/Debug/net8.0/ECommerce.Modules.Payment.csproj.CoreCompileInputs.cache
+/home/_ProDev_/Portfolio/E-Commerce/C#-Commerce/src/Modules/ECommerce.Modules.Payment/obj/Debug/net8.0/ECommerce.Modules.Payment.csproj.CopyComplete
+/home/_ProDev_/Portfolio/E-Commerce/C#-Commerce/src/Modules/ECommerce.Modules.Payment/obj/Debug/net8.0/ECommerce.Modules.Payment.dll
+/home/_ProDev_/Portfolio/E-Commerce/C#-Commerce/src/Modules/ECommerce.Modules.Payment/obj/Debug/net8.0/refint/ECommerce.Modules.Payment.dll
+/home/_ProDev_/Portfolio/E-Commerce/C#-Commerce/src/Modules/ECommerce.Modules.Payment/obj/Debug/net8.0/ECommerce.Modules.Payment.pdb
+/home/_ProDev_/Portfolio/E-Commerce/C#-Commerce/src/Modules/ECommerce.Modules.Payment/obj/Debug/net8.0/ref/ECommerce.Modules.Payment.dll

@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "Cox5TaxxbTPjusNYfxrf7TJ2tndlJFVviRtSvNutg59oVIMiN49juz9XSZun/+n67OipIIhwnh3o7gO7BdbioQ==",
+  "success": true,
+  "projectFilePath": "/home/_ProDev_/Portfolio/E-Commerce/C#-Commerce/src/ECommerce.Modules/ECommerce.Modules.csproj",
+  "expectedPackageFiles": [
+    "/home/_ProDev_/.nuget/packages/fluentvalidation/11.11.0/fluentvalidation.11.11.0.nupkg.sha512"
+  ],
+  "logs": []
+}

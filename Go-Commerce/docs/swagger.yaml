@@ -1,0 +1,1085 @@
+basePath: /api/v1
+definitions:
+  handler.SwaggerAddCartItemRequest:
+    properties:
+      product_id:
+        example: 11111111-1111-1111-1111-111111111111
+        type: string
+      quantity:
+        example: 2
+        type: integer
+    type: object
+  handler.SwaggerCheckoutRequest:
+    properties:
+      payment_token:
+        example: tok_test
+        type: string
+    type: object
+  handler.SwaggerCreateProductRequest:
+    properties:
+      active:
+        example: true
+        type: boolean
+      category:
+        example: electronics
+        type: string
+      description:
+        example: Ergonomic wireless mouse
+        type: string
+      name:
+        example: Wireless Mouse
+        type: string
+      price_cents:
+        example: 2999
+        type: integer
+    type: object
+  handler.SwaggerCreateSellerRequest:
+    properties:
+      email:
+        example: seller@example.com
+        type: string
+      full_name:
+        example: Seller Name
+        type: string
+      password:
+        example: StrongPass123
+        type: string
+    type: object
+  handler.SwaggerEnvelope:
+    properties:
+      data:
+        additionalProperties: true
+        type: object
+      error:
+        $ref: '#/definitions/handler.SwaggerErrorBody'
+      meta:
+        additionalProperties: true
+        type: object
+    type: object
+  handler.SwaggerErrorBody:
+    properties:
+      code:
+        example: VALIDATION_ERROR
+        type: string
+      message:
+        example: invalid payload
+        type: string
+    type: object
+  handler.SwaggerLoginRequest:
+    properties:
+      email:
+        example: customer@example.com
+        type: string
+      password:
+        example: StrongPass123
+        type: string
+    type: object
+  handler.SwaggerPayOrderRequest:
+    properties:
+      payment_token:
+        example: tok_test
+        type: string
+    type: object
+  handler.SwaggerRefreshRequest:
+    properties:
+      refresh_token:
+        type: string
+    type: object
+  handler.SwaggerRegisterRequest:
+    properties:
+      email:
+        example: customer@example.com
+        type: string
+      full_name:
+        example: Jane Doe
+        type: string
+      password:
+        example: StrongPass123
+        type: string
+      role:
+        example: customer
+        type: string
+    type: object
+  handler.SwaggerUpdateCartItemRequest:
+    properties:
+      quantity:
+        example: 3
+        type: integer
+    type: object
+  handler.SwaggerUpdateInventoryRequest:
+    properties:
+      stock:
+        example: 50
+        type: integer
+    type: object
+  handler.SwaggerUpdateProductRequest:
+    properties:
+      active:
+        example: true
+        type: boolean
+      category:
+        example: electronics
+        type: string
+      description:
+        example: Updated description
+        type: string
+      name:
+        example: Wireless Mouse v2
+        type: string
+      price_cents:
+        example: 3499
+        type: integer
+    type: object
+  handler.SwaggerUpdateProfileRequest:
+    properties:
+      full_name:
+        example: Jane Updated
+        type: string
+    type: object
+info:
+  contact: {}
+  description: Production-ready modular monolith E-Commerce backend API.
+  title: Go-Commerce API
+  version: "1.0"
+paths:
+  /admin/users:
+    get:
+      description: List users with optional role filter (admin only)
+      parameters:
+      - description: Page number
+        in: query
+        name: page
+        type: integer
+      - description: Page size
+        in: query
+        name: size
+        type: integer
+      - description: Role filter
+        in: query
+        name: role
+        type: string
+      produces:
+      - application/json
+      responses:
+        "200":
+          description: OK
+          schema:
+            $ref: '#/definitions/handler.SwaggerEnvelope'
+        "401":
+          description: Unauthorized
+          schema:
+            $ref: '#/definitions/handler.SwaggerEnvelope'
+        "403":
+          description: Forbidden
+          schema:
+            $ref: '#/definitions/handler.SwaggerEnvelope'
+        "500":
+          description: Internal Server Error
+          schema:
+            $ref: '#/definitions/handler.SwaggerEnvelope'
+      security:
+      - BearerAuth: []
+      summary: List users
+      tags:
+      - Admin
+  /admin/users/sellers:
+    post:
+      consumes:
+      - application/json
+      description: Create a seller user (admin only)
+      parameters:
+      - description: Seller payload
+        in: body
+        name: request
+        required: true
+        schema:
+          $ref: '#/definitions/handler.SwaggerCreateSellerRequest'
+      produces:
+      - application/json
+      responses:
+        "201":
+          description: Created
+          schema:
+            $ref: '#/definitions/handler.SwaggerEnvelope'
+        "400":
+          description: Bad Request
+          schema:
+            $ref: '#/definitions/handler.SwaggerEnvelope'
+        "401":
+          description: Unauthorized
+          schema:
+            $ref: '#/definitions/handler.SwaggerEnvelope'
+        "403":
+          description: Forbidden
+          schema:
+            $ref: '#/definitions/handler.SwaggerEnvelope'
+        "500":
+          description: Internal Server Error
+          schema:
+            $ref: '#/definitions/handler.SwaggerEnvelope'
+      security:
+      - BearerAuth: []
+      summary: Create seller
+      tags:
+      - Admin
+  /auth/login:
+    post:
+      consumes:
+      - application/json
+      description: Authenticate user and return access and refresh tokens
+      parameters:
+      - description: Login payload
+        in: body
+        name: request
+        required: true
+        schema:
+          $ref: '#/definitions/handler.SwaggerLoginRequest'
+      produces:
+      - application/json
+      responses:
+        "200":
+          description: OK
+          schema:
+            $ref: '#/definitions/handler.SwaggerEnvelope'
+        "400":
+          description: Bad Request
+          schema:
+            $ref: '#/definitions/handler.SwaggerEnvelope'
+        "401":
+          description: Unauthorized
+          schema:
+            $ref: '#/definitions/handler.SwaggerEnvelope'
+        "500":
+          description: Internal Server Error
+          schema:
+            $ref: '#/definitions/handler.SwaggerEnvelope'
+      summary: Login
+      tags:
+      - Auth
+  /auth/logout:
+    post:
+      consumes:
+      - application/json
+      description: Revoke refresh token session
+      parameters:
+      - description: Refresh token payload
+        in: body
+        name: request
+        required: true
+        schema:
+          $ref: '#/definitions/handler.SwaggerRefreshRequest'
+      produces:
+      - application/json
+      responses:
+        "200":
+          description: OK
+          schema:
+            $ref: '#/definitions/handler.SwaggerEnvelope'
+        "400":
+          description: Bad Request
+          schema:
+            $ref: '#/definitions/handler.SwaggerEnvelope'
+        "401":
+          description: Unauthorized
+          schema:
+            $ref: '#/definitions/handler.SwaggerEnvelope'
+        "500":
+          description: Internal Server Error
+          schema:
+            $ref: '#/definitions/handler.SwaggerEnvelope'
+      summary: Logout
+      tags:
+      - Auth
+  /auth/refresh:
+    post:
+      consumes:
+      - application/json
+      description: Rotate refresh token and return new access/refresh pair
+      parameters:
+      - description: Refresh token payload
+        in: body
+        name: request
+        required: true
+        schema:
+          $ref: '#/definitions/handler.SwaggerRefreshRequest'
+      produces:
+      - application/json
+      responses:
+        "200":
+          description: OK
+          schema:
+            $ref: '#/definitions/handler.SwaggerEnvelope'
+        "400":
+          description: Bad Request
+          schema:
+            $ref: '#/definitions/handler.SwaggerEnvelope'
+        "401":
+          description: Unauthorized
+          schema:
+            $ref: '#/definitions/handler.SwaggerEnvelope'
+        "500":
+          description: Internal Server Error
+          schema:
+            $ref: '#/definitions/handler.SwaggerEnvelope'
+      summary: Refresh token
+      tags:
+      - Auth
+  /auth/register:
+    post:
+      consumes:
+      - application/json
+      description: Register a new customer or seller account
+      parameters:
+      - description: Registration payload
+        in: body
+        name: request
+        required: true
+        schema:
+          $ref: '#/definitions/handler.SwaggerRegisterRequest'
+      produces:
+      - application/json
+      responses:
+        "201":
+          description: Created
+          schema:
+            $ref: '#/definitions/handler.SwaggerEnvelope'
+        "400":
+          description: Bad Request
+          schema:
+            $ref: '#/definitions/handler.SwaggerEnvelope'
+        "403":
+          description: Forbidden
+          schema:
+            $ref: '#/definitions/handler.SwaggerEnvelope'
+        "409":
+          description: Conflict
+          schema:
+            $ref: '#/definitions/handler.SwaggerEnvelope'
+        "500":
+          description: Internal Server Error
+          schema:
+            $ref: '#/definitions/handler.SwaggerEnvelope'
+      summary: Register account
+      tags:
+      - Auth
+  /cart:
+    delete:
+      description: Remove all items from authenticated customer cart
+      produces:
+      - application/json
+      responses:
+        "200":
+          description: OK
+          schema:
+            $ref: '#/definitions/handler.SwaggerEnvelope'
+        "401":
+          description: Unauthorized
+          schema:
+            $ref: '#/definitions/handler.SwaggerEnvelope'
+        "403":
+          description: Forbidden
+          schema:
+            $ref: '#/definitions/handler.SwaggerEnvelope'
+        "500":
+          description: Internal Server Error
+          schema:
+            $ref: '#/definitions/handler.SwaggerEnvelope'
+      security:
+      - BearerAuth: []
+      summary: Clear cart
+      tags:
+      - Cart
+    get:
+      description: Get authenticated customer cart
+      produces:
+      - application/json
+      responses:
+        "200":
+          description: OK
+          schema:
+            $ref: '#/definitions/handler.SwaggerEnvelope'
+        "401":
+          description: Unauthorized
+          schema:
+            $ref: '#/definitions/handler.SwaggerEnvelope'
+        "403":
+          description: Forbidden
+          schema:
+            $ref: '#/definitions/handler.SwaggerEnvelope'
+        "500":
+          description: Internal Server Error
+          schema:
+            $ref: '#/definitions/handler.SwaggerEnvelope'
+      security:
+      - BearerAuth: []
+      summary: Get cart
+      tags:
+      - Cart
+  /cart/items:
+    post:
+      consumes:
+      - application/json
+      description: Add or replace item quantity in cart
+      parameters:
+      - description: Add cart item payload
+        in: body
+        name: request
+        required: true
+        schema:
+          $ref: '#/definitions/handler.SwaggerAddCartItemRequest'
+      produces:
+      - application/json
+      responses:
+        "201":
+          description: Created
+          schema:
+            $ref: '#/definitions/handler.SwaggerEnvelope'
+        "400":
+          description: Bad Request
+          schema:
+            $ref: '#/definitions/handler.SwaggerEnvelope'
+        "401":
+          description: Unauthorized
+          schema:
+            $ref: '#/definitions/handler.SwaggerEnvelope'
+        "403":
+          description: Forbidden
+          schema:
+            $ref: '#/definitions/handler.SwaggerEnvelope'
+        "404":
+          description: Not Found
+          schema:
+            $ref: '#/definitions/handler.SwaggerEnvelope'
+        "500":
+          description: Internal Server Error
+          schema:
+            $ref: '#/definitions/handler.SwaggerEnvelope'
+      security:
+      - BearerAuth: []
+      summary: Add cart item
+      tags:
+      - Cart
+  /cart/items/{itemID}:
+    delete:
+      description: Delete an item from cart
+      parameters:
+      - description: Cart item ID
+        in: path
+        name: itemID
+        required: true
+        type: string
+      produces:
+      - application/json
+      responses:
+        "200":
+          description: OK
+          schema:
+            $ref: '#/definitions/handler.SwaggerEnvelope'
+        "401":
+          description: Unauthorized
+          schema:
+            $ref: '#/definitions/handler.SwaggerEnvelope'
+        "403":
+          description: Forbidden
+          schema:
+            $ref: '#/definitions/handler.SwaggerEnvelope'
+        "500":
+          description: Internal Server Error
+          schema:
+            $ref: '#/definitions/handler.SwaggerEnvelope'
+      security:
+      - BearerAuth: []
+      summary: Delete cart item
+      tags:
+      - Cart
+    patch:
+      consumes:
+      - application/json
+      description: Update cart item quantity
+      parameters:
+      - description: Cart item ID
+        in: path
+        name: itemID
+        required: true
+        type: string
+      - description: Update cart item payload
+        in: body
+        name: request
+        required: true
+        schema:
+          $ref: '#/definitions/handler.SwaggerUpdateCartItemRequest'
+      produces:
+      - application/json
+      responses:
+        "200":
+          description: OK
+          schema:
+            $ref: '#/definitions/handler.SwaggerEnvelope'
+        "400":
+          description: Bad Request
+          schema:
+            $ref: '#/definitions/handler.SwaggerEnvelope'
+        "401":
+          description: Unauthorized
+          schema:
+            $ref: '#/definitions/handler.SwaggerEnvelope'
+        "403":
+          description: Forbidden
+          schema:
+            $ref: '#/definitions/handler.SwaggerEnvelope'
+        "500":
+          description: Internal Server Error
+          schema:
+            $ref: '#/definitions/handler.SwaggerEnvelope'
+      security:
+      - BearerAuth: []
+      summary: Update cart item
+      tags:
+      - Cart
+  /health/live:
+    get:
+      description: Returns service liveness status
+      produces:
+      - application/json
+      responses:
+        "200":
+          description: OK
+          schema:
+            $ref: '#/definitions/handler.SwaggerEnvelope'
+      summary: Liveness check
+      tags:
+      - Health
+  /health/ready:
+    get:
+      description: Returns service readiness status
+      produces:
+      - application/json
+      responses:
+        "200":
+          description: OK
+          schema:
+            $ref: '#/definitions/handler.SwaggerEnvelope'
+      summary: Readiness check
+      tags:
+      - Health
+  /inventory/{productID}:
+    get:
+      description: Get inventory by product ID
+      parameters:
+      - description: Product ID
+        in: path
+        name: productID
+        required: true
+        type: string
+      produces:
+      - application/json
+      responses:
+        "200":
+          description: OK
+          schema:
+            $ref: '#/definitions/handler.SwaggerEnvelope'
+        "404":
+          description: Not Found
+          schema:
+            $ref: '#/definitions/handler.SwaggerEnvelope'
+        "500":
+          description: Internal Server Error
+          schema:
+            $ref: '#/definitions/handler.SwaggerEnvelope'
+      summary: Get inventory
+      tags:
+      - Inventory
+    put:
+      consumes:
+      - application/json
+      description: Upsert stock for a product (seller owns product or admin)
+      parameters:
+      - description: Product ID
+        in: path
+        name: productID
+        required: true
+        type: string
+      - description: Update inventory payload
+        in: body
+        name: request
+        required: true
+        schema:
+          $ref: '#/definitions/handler.SwaggerUpdateInventoryRequest'
+      produces:
+      - application/json
+      responses:
+        "200":
+          description: OK
+          schema:
+            $ref: '#/definitions/handler.SwaggerEnvelope'
+        "400":
+          description: Bad Request
+          schema:
+            $ref: '#/definitions/handler.SwaggerEnvelope'
+        "401":
+          description: Unauthorized
+          schema:
+            $ref: '#/definitions/handler.SwaggerEnvelope'
+        "403":
+          description: Forbidden
+          schema:
+            $ref: '#/definitions/handler.SwaggerEnvelope'
+        "404":
+          description: Not Found
+          schema:
+            $ref: '#/definitions/handler.SwaggerEnvelope'
+        "500":
+          description: Internal Server Error
+          schema:
+            $ref: '#/definitions/handler.SwaggerEnvelope'
+      security:
+      - BearerAuth: []
+      summary: Update inventory stock
+      tags:
+      - Inventory
+  /orders:
+    get:
+      description: List orders for authenticated user/seller
+      parameters:
+      - description: Page number
+        in: query
+        name: page
+        type: integer
+      - description: Page size
+        in: query
+        name: size
+        type: integer
+      - description: Order status filter
+        in: query
+        name: status
+        type: string
+      produces:
+      - application/json
+      responses:
+        "200":
+          description: OK
+          schema:
+            $ref: '#/definitions/handler.SwaggerEnvelope'
+        "401":
+          description: Unauthorized
+          schema:
+            $ref: '#/definitions/handler.SwaggerEnvelope'
+        "500":
+          description: Internal Server Error
+          schema:
+            $ref: '#/definitions/handler.SwaggerEnvelope'
+      security:
+      - BearerAuth: []
+      summary: List orders
+      tags:
+      - Order
+  /orders/{id}:
+    get:
+      description: Get order by ID if permitted by role and ownership
+      parameters:
+      - description: Order ID
+        in: path
+        name: id
+        required: true
+        type: string
+      produces:
+      - application/json
+      responses:
+        "200":
+          description: OK
+          schema:
+            $ref: '#/definitions/handler.SwaggerEnvelope'
+        "401":
+          description: Unauthorized
+          schema:
+            $ref: '#/definitions/handler.SwaggerEnvelope'
+        "403":
+          description: Forbidden
+          schema:
+            $ref: '#/definitions/handler.SwaggerEnvelope'
+        "404":
+          description: Not Found
+          schema:
+            $ref: '#/definitions/handler.SwaggerEnvelope'
+        "500":
+          description: Internal Server Error
+          schema:
+            $ref: '#/definitions/handler.SwaggerEnvelope'
+      security:
+      - BearerAuth: []
+      summary: Get order
+      tags:
+      - Order
+  /orders/checkout:
+    post:
+      consumes:
+      - application/json
+      description: Create order from cart, reserve inventory, and trigger payment
+        flow
+      parameters:
+      - description: Idempotency key for safe retries
+        in: header
+        name: Idempotency-Key
+        type: string
+      - description: Checkout payload
+        in: body
+        name: request
+        schema:
+          $ref: '#/definitions/handler.SwaggerCheckoutRequest'
+      produces:
+      - application/json
+      responses:
+        "201":
+          description: Created
+          schema:
+            $ref: '#/definitions/handler.SwaggerEnvelope'
+        "400":
+          description: Bad Request
+          schema:
+            $ref: '#/definitions/handler.SwaggerEnvelope'
+        "401":
+          description: Unauthorized
+          schema:
+            $ref: '#/definitions/handler.SwaggerEnvelope'
+        "403":
+          description: Forbidden
+          schema:
+            $ref: '#/definitions/handler.SwaggerEnvelope'
+        "409":
+          description: Conflict
+          schema:
+            $ref: '#/definitions/handler.SwaggerEnvelope'
+        "500":
+          description: Internal Server Error
+          schema:
+            $ref: '#/definitions/handler.SwaggerEnvelope'
+      security:
+      - BearerAuth: []
+      summary: Checkout cart
+      tags:
+      - Order
+  /payments/{orderID}/pay:
+    post:
+      consumes:
+      - application/json
+      description: Process mock payment for an order
+      parameters:
+      - description: Order ID
+        in: path
+        name: orderID
+        required: true
+        type: string
+      - description: Payment payload
+        in: body
+        name: request
+        required: true
+        schema:
+          $ref: '#/definitions/handler.SwaggerPayOrderRequest'
+      produces:
+      - application/json
+      responses:
+        "200":
+          description: OK
+          schema:
+            $ref: '#/definitions/handler.SwaggerEnvelope'
+        "400":
+          description: Bad Request
+          schema:
+            $ref: '#/definitions/handler.SwaggerEnvelope'
+        "401":
+          description: Unauthorized
+          schema:
+            $ref: '#/definitions/handler.SwaggerEnvelope'
+        "403":
+          description: Forbidden
+          schema:
+            $ref: '#/definitions/handler.SwaggerEnvelope'
+        "404":
+          description: Not Found
+          schema:
+            $ref: '#/definitions/handler.SwaggerEnvelope'
+        "500":
+          description: Internal Server Error
+          schema:
+            $ref: '#/definitions/handler.SwaggerEnvelope'
+      security:
+      - BearerAuth: []
+      summary: Pay order
+      tags:
+      - Payment
+  /products:
+    get:
+      description: List products with pagination, search, sorting, and filters
+      parameters:
+      - description: Page number
+        in: query
+        name: page
+        type: integer
+      - description: Page size
+        in: query
+        name: size
+        type: integer
+      - description: Search query
+        in: query
+        name: q
+        type: string
+      - description: Sort field (created_at|price|name)
+        in: query
+        name: sort
+        type: string
+      - description: Sort order (asc|desc)
+        in: query
+        name: order
+        type: string
+      - description: Category filter
+        in: query
+        name: category
+        type: string
+      - description: Seller ID filter
+        in: query
+        name: seller_id
+        type: string
+      - description: Minimum price (cents)
+        in: query
+        name: min_price
+        type: integer
+      - description: Maximum price (cents)
+        in: query
+        name: max_price
+        type: integer
+      produces:
+      - application/json
+      responses:
+        "200":
+          description: OK
+          schema:
+            $ref: '#/definitions/handler.SwaggerEnvelope'
+        "500":
+          description: Internal Server Error
+          schema:
+            $ref: '#/definitions/handler.SwaggerEnvelope'
+      summary: List products
+      tags:
+      - Product
+    post:
+      consumes:
+      - application/json
+      description: Create a product (seller or admin)
+      parameters:
+      - description: Create product payload
+        in: body
+        name: request
+        required: true
+        schema:
+          $ref: '#/definitions/handler.SwaggerCreateProductRequest'
+      produces:
+      - application/json
+      responses:
+        "201":
+          description: Created
+          schema:
+            $ref: '#/definitions/handler.SwaggerEnvelope'
+        "400":
+          description: Bad Request
+          schema:
+            $ref: '#/definitions/handler.SwaggerEnvelope'
+        "401":
+          description: Unauthorized
+          schema:
+            $ref: '#/definitions/handler.SwaggerEnvelope'
+        "403":
+          description: Forbidden
+          schema:
+            $ref: '#/definitions/handler.SwaggerEnvelope'
+        "500":
+          description: Internal Server Error
+          schema:
+            $ref: '#/definitions/handler.SwaggerEnvelope'
+      security:
+      - BearerAuth: []
+      summary: Create product
+      tags:
+      - Product
+  /products/{id}:
+    delete:
+      description: Delete a product (seller owns product, admin can delete any)
+      parameters:
+      - description: Product ID
+        in: path
+        name: id
+        required: true
+        type: string
+      produces:
+      - application/json
+      responses:
+        "200":
+          description: OK
+          schema:
+            $ref: '#/definitions/handler.SwaggerEnvelope'
+        "401":
+          description: Unauthorized
+          schema:
+            $ref: '#/definitions/handler.SwaggerEnvelope'
+        "403":
+          description: Forbidden
+          schema:
+            $ref: '#/definitions/handler.SwaggerEnvelope'
+        "404":
+          description: Not Found
+          schema:
+            $ref: '#/definitions/handler.SwaggerEnvelope'
+        "500":
+          description: Internal Server Error
+          schema:
+            $ref: '#/definitions/handler.SwaggerEnvelope'
+      security:
+      - BearerAuth: []
+      summary: Delete product
+      tags:
+      - Product
+    get:
+      description: Get a product by ID
+      parameters:
+      - description: Product ID
+        in: path
+        name: id
+        required: true
+        type: string
+      produces:
+      - application/json
+      responses:
+        "200":
+          description: OK
+          schema:
+            $ref: '#/definitions/handler.SwaggerEnvelope'
+        "404":
+          description: Not Found
+          schema:
+            $ref: '#/definitions/handler.SwaggerEnvelope'
+        "500":
+          description: Internal Server Error
+          schema:
+            $ref: '#/definitions/handler.SwaggerEnvelope'
+      summary: Get product
+      tags:
+      - Product
+    patch:
+      consumes:
+      - application/json
+      description: Update product fields (seller owns product, admin can update any)
+      parameters:
+      - description: Product ID
+        in: path
+        name: id
+        required: true
+        type: string
+      - description: Update product payload
+        in: body
+        name: request
+        required: true
+        schema:
+          $ref: '#/definitions/handler.SwaggerUpdateProductRequest'
+      produces:
+      - application/json
+      responses:
+        "200":
+          description: OK
+          schema:
+            $ref: '#/definitions/handler.SwaggerEnvelope'
+        "400":
+          description: Bad Request
+          schema:
+            $ref: '#/definitions/handler.SwaggerEnvelope'
+        "401":
+          description: Unauthorized
+          schema:
+            $ref: '#/definitions/handler.SwaggerEnvelope'
+        "403":
+          description: Forbidden
+          schema:
+            $ref: '#/definitions/handler.SwaggerEnvelope'
+        "404":
+          description: Not Found
+          schema:
+            $ref: '#/definitions/handler.SwaggerEnvelope'
+        "500":
+          description: Internal Server Error
+          schema:
+            $ref: '#/definitions/handler.SwaggerEnvelope'
+      security:
+      - BearerAuth: []
+      summary: Update product
+      tags:
+      - Product
+  /users/me:
+    get:
+      description: Retrieve authenticated user profile
+      produces:
+      - application/json
+      responses:
+        "200":
+          description: OK
+          schema:
+            $ref: '#/definitions/handler.SwaggerEnvelope'
+        "401":
+          description: Unauthorized
+          schema:
+            $ref: '#/definitions/handler.SwaggerEnvelope'
+        "404":
+          description: Not Found
+          schema:
+            $ref: '#/definitions/handler.SwaggerEnvelope'
+        "500":
+          description: Internal Server Error
+          schema:
+            $ref: '#/definitions/handler.SwaggerEnvelope'
+      security:
+      - BearerAuth: []
+      summary: Get current user
+      tags:
+      - User
+    patch:
+      consumes:
+      - application/json
+      description: Update authenticated user profile
+      parameters:
+      - description: Profile update payload
+        in: body
+        name: request
+        required: true
+        schema:
+          $ref: '#/definitions/handler.SwaggerUpdateProfileRequest'
+      produces:
+      - application/json
+      responses:
+        "200":
+          description: OK
+          schema:
+            $ref: '#/definitions/handler.SwaggerEnvelope'
+        "400":
+          description: Bad Request
+          schema:
+            $ref: '#/definitions/handler.SwaggerEnvelope'
+        "401":
+          description: Unauthorized
+          schema:
+            $ref: '#/definitions/handler.SwaggerEnvelope'
+        "500":
+          description: Internal Server Error
+          schema:
+            $ref: '#/definitions/handler.SwaggerEnvelope'
+      security:
+      - BearerAuth: []
+      summary: Update current user
+      tags:
+      - User
+schemes:
+- http
+- https
+securityDefinitions:
+  BearerAuth:
+    description: 'Bearer access token. Example: "Bearer <token>"'
+    in: header
+    name: Authorization
+    type: apiKey
+swagger: "2.0"

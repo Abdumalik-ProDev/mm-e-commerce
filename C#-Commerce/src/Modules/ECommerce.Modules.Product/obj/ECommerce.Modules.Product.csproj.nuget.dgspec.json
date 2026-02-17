@@ -1,0 +1,240 @@
+{
+  "format": 1,
+  "restore": {
+    "/home/_ProDev_/Portfolio/Modular-Monolith-E-Commerce/C#-Commerce/src/Modules/ECommerce.Modules.Product/ECommerce.Modules.Product.csproj": {}
+  },
+  "projects": {
+    "/home/_ProDev_/Portfolio/Modular-Monolith-E-Commerce/C#-Commerce/src/ECommerce.Core/ECommerce.Core.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/home/_ProDev_/Portfolio/Modular-Monolith-E-Commerce/C#-Commerce/src/ECommerce.Core/ECommerce.Core.csproj",
+        "projectName": "ECommerce.Core",
+        "projectPath": "/home/_ProDev_/Portfolio/Modular-Monolith-E-Commerce/C#-Commerce/src/ECommerce.Core/ECommerce.Core.csproj",
+        "packagesPath": "/home/_ProDev_/.nuget/packages/",
+        "outputPath": "/home/_ProDev_/Portfolio/Modular-Monolith-E-Commerce/C#-Commerce/src/ECommerce.Core/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/home/_ProDev_/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "Microsoft.EntityFrameworkCore": {
+              "target": "Package",
+              "version": "[8.0.0, )"
+            },
+            "Microsoft.EntityFrameworkCore.Abstractions": {
+              "target": "Package",
+              "version": "[8.0.0, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/lib64/dotnet/sdk/8.0.123/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "/home/_ProDev_/Portfolio/Modular-Monolith-E-Commerce/C#-Commerce/src/ECommerce.Infrastructure/ECommerce.Infrastructure.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/home/_ProDev_/Portfolio/Modular-Monolith-E-Commerce/C#-Commerce/src/ECommerce.Infrastructure/ECommerce.Infrastructure.csproj",
+        "projectName": "ECommerce.Infrastructure",
+        "projectPath": "/home/_ProDev_/Portfolio/Modular-Monolith-E-Commerce/C#-Commerce/src/ECommerce.Infrastructure/ECommerce.Infrastructure.csproj",
+        "packagesPath": "/home/_ProDev_/.nuget/packages/",
+        "outputPath": "/home/_ProDev_/Portfolio/Modular-Monolith-E-Commerce/C#-Commerce/src/ECommerce.Infrastructure/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/home/_ProDev_/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "/home/_ProDev_/Portfolio/Modular-Monolith-E-Commerce/C#-Commerce/src/ECommerce.Core/ECommerce.Core.csproj": {
+                "projectPath": "/home/_ProDev_/Portfolio/Modular-Monolith-E-Commerce/C#-Commerce/src/ECommerce.Core/ECommerce.Core.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "FluentValidation.DependencyInjectionExtensions": {
+              "target": "Package",
+              "version": "[11.9.0, )"
+            },
+            "MediatR": {
+              "target": "Package",
+              "version": "[12.2.0, )"
+            },
+            "Microsoft.AspNetCore.Authentication.JwtBearer": {
+              "target": "Package",
+              "version": "[8.0.2, )"
+            },
+            "Microsoft.EntityFrameworkCore": {
+              "target": "Package",
+              "version": "[8.0.2, )"
+            },
+            "Npgsql.EntityFrameworkCore.PostgreSQL": {
+              "target": "Package",
+              "version": "[8.0.2, )"
+            },
+            "Serilog": {
+              "target": "Package",
+              "version": "[3.1.1, )"
+            },
+            "Serilog.Extensions.Logging": {
+              "target": "Package",
+              "version": "[8.0.0, )"
+            },
+            "Serilog.Sinks.Console": {
+              "target": "Package",
+              "version": "[5.0.1, )"
+            },
+            "Serilog.Sinks.File": {
+              "target": "Package",
+              "version": "[5.0.0, )"
+            },
+            "StackExchange.Redis": {
+              "target": "Package",
+              "version": "[2.7.23, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/lib64/dotnet/sdk/8.0.123/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "/home/_ProDev_/Portfolio/Modular-Monolith-E-Commerce/C#-Commerce/src/Modules/ECommerce.Modules.Product/ECommerce.Modules.Product.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/home/_ProDev_/Portfolio/Modular-Monolith-E-Commerce/C#-Commerce/src/Modules/ECommerce.Modules.Product/ECommerce.Modules.Product.csproj",
+        "projectName": "ECommerce.Modules.Product",
+        "projectPath": "/home/_ProDev_/Portfolio/Modular-Monolith-E-Commerce/C#-Commerce/src/Modules/ECommerce.Modules.Product/ECommerce.Modules.Product.csproj",
+        "packagesPath": "/home/_ProDev_/.nuget/packages/",
+        "outputPath": "/home/_ProDev_/Portfolio/Modular-Monolith-E-Commerce/C#-Commerce/src/Modules/ECommerce.Modules.Product/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/home/_ProDev_/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "/home/_ProDev_/Portfolio/Modular-Monolith-E-Commerce/C#-Commerce/src/ECommerce.Core/ECommerce.Core.csproj": {
+                "projectPath": "/home/_ProDev_/Portfolio/Modular-Monolith-E-Commerce/C#-Commerce/src/ECommerce.Core/ECommerce.Core.csproj"
+              },
+              "/home/_ProDev_/Portfolio/Modular-Monolith-E-Commerce/C#-Commerce/src/ECommerce.Infrastructure/ECommerce.Infrastructure.csproj": {
+                "projectPath": "/home/_ProDev_/Portfolio/Modular-Monolith-E-Commerce/C#-Commerce/src/ECommerce.Infrastructure/ECommerce.Infrastructure.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "FluentValidation": {
+              "target": "Package",
+              "version": "[11.9.1, )"
+            },
+            "StackExchange.Redis": {
+              "target": "Package",
+              "version": "[2.7.23, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/lib64/dotnet/sdk/8.0.123/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}

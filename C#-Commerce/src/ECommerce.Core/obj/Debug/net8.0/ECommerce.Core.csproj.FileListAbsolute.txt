@@ -1,0 +1,12 @@
+/home/_ProDev_/Portfolio/E-Commerce/C#-Commerce/src/ECommerce.Core/bin/Debug/net8.0/ECommerce.Core.deps.json
+/home/_ProDev_/Portfolio/E-Commerce/C#-Commerce/src/ECommerce.Core/bin/Debug/net8.0/ECommerce.Core.dll
+/home/_ProDev_/Portfolio/E-Commerce/C#-Commerce/src/ECommerce.Core/bin/Debug/net8.0/ECommerce.Core.pdb
+/home/_ProDev_/Portfolio/E-Commerce/C#-Commerce/src/ECommerce.Core/obj/Debug/net8.0/ECommerce.Core.csproj.AssemblyReference.cache
+/home/_ProDev_/Portfolio/E-Commerce/C#-Commerce/src/ECommerce.Core/obj/Debug/net8.0/ECommerce.Core.GeneratedMSBuildEditorConfig.editorconfig
+/home/_ProDev_/Portfolio/E-Commerce/C#-Commerce/src/ECommerce.Core/obj/Debug/net8.0/ECommerce.Core.AssemblyInfoInputs.cache
+/home/_ProDev_/Portfolio/E-Commerce/C#-Commerce/src/ECommerce.Core/obj/Debug/net8.0/ECommerce.Core.AssemblyInfo.cs
+/home/_ProDev_/Portfolio/E-Commerce/C#-Commerce/src/ECommerce.Core/obj/Debug/net8.0/ECommerce.Core.csproj.CoreCompileInputs.cache
+/home/_ProDev_/Portfolio/E-Commerce/C#-Commerce/src/ECommerce.Core/obj/Debug/net8.0/ECommerce.Core.dll
+/home/_ProDev_/Portfolio/E-Commerce/C#-Commerce/src/ECommerce.Core/obj/Debug/net8.0/refint/ECommerce.Core.dll
+/home/_ProDev_/Portfolio/E-Commerce/C#-Commerce/src/ECommerce.Core/obj/Debug/net8.0/ECommerce.Core.pdb
+/home/_ProDev_/Portfolio/E-Commerce/C#-Commerce/src/ECommerce.Core/obj/Debug/net8.0/ref/ECommerce.Core.dll

@@ -1,0 +1,40 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <IsTestProject>true</IsTestProject>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <LangVersion>latest</LangVersion>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="xunit" Version="2.6.6" />
+    <PackageReference Include="xunit.runner.visualstudio" Version="2.5.6">
+      <PrivateAssets>all</PrivateAssets>
+      <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+    </PackageReference>
+    <PackageReference Include="Microsoft.NET.Test.Sdk" Version="17.9.0" />
+    <PackageReference Include="Moq" Version="4.20.70" />
+    <PackageReference Include="FluentAssertions" Version="6.12.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\ECommerce.API\ECommerce.API.csproj" />
+    <ProjectReference Include="..\..\src\ECommerce.Core\ECommerce.Core.csproj" />
+    <ProjectReference Include="..\..\src\ECommerce.Infrastructure\ECommerce.Infrastructure.csproj" />
+    <ProjectReference
+      Include="..\..\src\Modules\ECommerce.Modules.User\ECommerce.Modules.User.csproj" />
+    <ProjectReference
+      Include="..\..\src\Modules\ECommerce.Modules.Product\ECommerce.Modules.Product.csproj" />
+    <ProjectReference
+      Include="..\..\src\Modules\ECommerce.Modules.Inventory\ECommerce.Modules.Inventory.csproj" />
+    <ProjectReference
+      Include="..\..\src\Modules\ECommerce.Modules.Cart\ECommerce.Modules.Cart.csproj" />
+    <ProjectReference
+      Include="..\..\src\Modules\ECommerce.Modules.Order\ECommerce.Modules.Order.csproj" />
+    <ProjectReference
+      Include="..\..\src\Modules\ECommerce.Modules.Payment\ECommerce.Modules.Payment.csproj" />
+  </ItemGroup>
+
+</Project>

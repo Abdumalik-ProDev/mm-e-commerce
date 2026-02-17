@@ -1,0 +1,45 @@
+spring:
+  application:
+    name: java-commerce
+  profiles:
+    default: dev
+  jpa:
+    open-in-view: false
+    hibernate:
+      ddl-auto: validate
+    properties:
+      hibernate:
+        format_sql: true
+  flyway:
+    enabled: true
+    locations: classpath:db/migration
+  cache:
+    type: redis
+  data:
+    redis:
+      timeout: 2s
+
+server:
+  port: 8080
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info,prometheus
+
+security:
+  jwt:
+    secret: ${JWT_SECRET:VGhpcy1pcy1hLXN0cm9uZy1kZW1vLXNlY3JldC1jaGFuZ2UtbWUtaW4tcHJvZA==}
+    expiration-minutes: ${JWT_EXPIRATION_MINUTES:60}
+
+app:
+  cache:
+    product-ttl: PT10M
+
+logging:
+  pattern:
+    level: "%5p [traceId=%X{traceId:-}]"
+  level:
+    root: INFO
+    com.ecommerce: INFO

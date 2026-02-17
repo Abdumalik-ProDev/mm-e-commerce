@@ -1,0 +1,19 @@
+spring:
+  datasource:
+    url: jdbc:tc:postgresql:17:///ecommerce
+    driver-class-name: org.testcontainers.jdbc.ContainerDatabaseDriver
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    show-sql: false
+  flyway:
+    enabled: true
+  data:
+    redis:
+      host: localhost
+      port: 6379
+
+security:
+  jwt:
+    secret: VGhpcy1pcy1hLXN0cm9uZy1kZW1vLXNlY3JldC1jaGFuZ2UtbWUtaW4tcHJvZA==
+    expiration-minutes: 60
